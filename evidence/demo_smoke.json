@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q31",
+    "rule": "test[::7]",
+    "returned": 5,
+    "hit": false
+  },
+  {
+    "id": "Q38",
+    "rule": "test[::7]",
+    "returned": 5,
+    "hit": false
+  },
+  {
+    "id": "Q45",
+    "rule": "test[::7]",
+    "returned": 5,
+    "hit": false
+  },
+  {
+    "id": "Q52",
+    "rule": "test[::7]",
+    "returned": 5,
+    "hit": false
+  },
+  {
+    "id": "Q59",
+    "rule": "test[::7]",
+    "returned": 5,
+    "hit": false
+  },
+  {
+    "query": "Где герой рассуждает о совести?",
+    "returned": 3,
+    "first_chapter": "Часть I, глава VI",
+    "verification": "schema_only"
+  },
+  {
+    "query": "Где герою передают деньги в долг?",
+    "returned": 3,
+    "first_chapter": "Часть II, глава V",
+    "verification": "schema_only"
+  },
+  {
+    "query": "Кто отвёл ребёнка к дому по просьбе незнакомца?",
+    "returned": 3,
+    "first_chapter": "Часть I, глава IV",
+    "verification": "schema_only"
+  }
+]
