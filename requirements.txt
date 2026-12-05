@@ -1,0 +1,7 @@
+lxml==6.1.1
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+snowballstemmer==3.0.1
+onnxruntime==1.24.4
+tokenizers==0.22.2
