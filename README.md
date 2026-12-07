@@ -117,6 +117,10 @@ python -m v3.evaluate --split test
 
 ## Источники
 
-Текст романа взят из [Викитеки](https://ru.wikisource.org/wiki/Преступление_и_наказание_(Достоевский)). Версии глав и контрольные суммы находятся в `benchmark/source_revisions.json`. Портрет В. Г. Перова, 1872 год, взят из [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dostoevskij_1872.jpg).
+Текст романа взят из [Викитеки](https://ru.wikisource.org/wiki/Преступление_и_наказание_(Достоевский)), оригинальное произведение находится в общественном достоянии, текстовая версия следует лицензии Викитеки. Версии глав и контрольные суммы находятся в `benchmark/source_revisions.json`. 
+### Изображения
+- Портрет Ф. М. Достоевского, художник В. Г. Перов, 1872 год.
+  Источник: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Dostoevskij_1872.jpg
+  Статус авторских прав: общественное достояние (Public Domain).
 
 В комплект входят [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) с лицензией MIT, шрифты PT Serif с Open Font License и Swagger UI с лицензией Apache 2.0. Лицензии лежат рядом с соответствующими файлами.
