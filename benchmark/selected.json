@@ -1,0 +1,5 @@
+{
+  "method": "tfidf",
+  "split": "dev",
+  "selection": "hit_at_5, mrr_at_5, METHODS order"
+}
