@@ -2,8 +2,9 @@
 __pycache__/
 *.pyc
 v3-history.bundle
+.DS_Store
 
 data/e5/*.onnx
 data/e5/*.npy
 data/e5/*.npz
-data/e5/*.json
+data/e5/tokenizer.json
